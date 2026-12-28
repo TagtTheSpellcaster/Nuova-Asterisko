@@ -4,84 +4,66 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fallout – Scala Reale | Nuova Asterisko SRLs</title>
+  <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenuto">Salta al contenuto principale</a>
 
   <header class="site-header">
-    <div class="container">
-      <a href="index.html" class="brand" aria-label="Nuova Asterisko SRLs — Torna alla home">
-        <svg class="brand-logo" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M12 22 L40 34 L68 22 L68 58 L40 70 L12 58 Z" stroke="#146392" stroke-width="3.2" stroke-linejoin="round"/>
-          <path d="M40 34 L40 70" stroke="#146392" stroke-width="3.2"/>
-          <path d="M18 16 L40 26 L62 16" stroke="#146392" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M26 11 L40 18 L54 11" stroke="#146392" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        <span class="brand-text">
-          <span class="brand-title">Nuova Asterisko SRLs</span>
-          <span class="brand-tagline">Diamo voce ai mondi immaginari</span>
-        </span>
+    <div class="container header-row">
+      <a href="index.html" class="brand">
+        <svg viewBox="80 30 430 500" aria-hidden="true" fill="none" stroke="#0f4e7d" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M98 96L294 175L491 97M294 175V510M98 96V418C170 422 240 448 294 510C348 448 420 422 491 418V194L346 255M346 205L491 146M163 73L294 129L426 73M219 45L294 76L367 45"/></svg>
+        <span><span class="brand-title">Nuova Asterisko SRLs</span><span class="brand-tagline">Diamo voce ai mondi immaginari</span></span>
       </a>
+      <nav class="site-nav" aria-label="Navigazione principale"><ul><li><a href="index.html">Home</a></li><li><a href="portfolio.html" aria-current="page">Portfolio</a></li><li><a href="blog.html">Blog</a></li><li><a href="#contatti">Contatti</a></li></ul></nav>
     </div>
-
-    <nav class="site-nav" aria-label="Navigazione principale">
-      <div class="container">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="blog.html">Blog</a></li>
-          <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
-          <li><a href="privacy.html">Informativa sulla privacy</a></li>
-          <li><a href="accessibilita.html">Dichiarazione di accessibilità</a></li>
-          <li><a href="cookie.html">Cookie Policy</a></li>
-        </ul>
-      </div>
-    </nav>
   </header>
 
-  <main id="contenuto" class="section">
-    <div class="container">
-      <p><a href="portfolio.html">&larr; Torna al portfolio</a></p>
-
-      <article class="project-detail">
-        <h1>Fallout – Scala Reale</h1>
-        <figure class="project-cover">
-          <img src="img/portfolio/scala-reale.webp" alt="Copertina di Fallout – Scala Reale">
-        </figure>
-
-        <div class="project-meta">
-          <div><strong>Tipo di progetto:</strong> Traduzione</div>
-          <div><strong>Data:</strong> Aprile 2026 (in uscita per Lucca Comics &amp; Games 2026)</div>
-          <div><strong>Lingua:</strong> Inglese &gt; Italiano</div>
-          <div><strong>Editore:</strong> Need Games</div>
+  <main id="contenuto">
+    <article class="container section">
+      <a class="back" href="portfolio.html">← Tutti i progetti</a>
+      <div class="project">
+        <figure class="project-cover"><img src="img/portfolio/scala-reale.webp" alt="Copertina di Fallout – Scala Reale" width="1000" height="1000"></figure>
+        <div>
+          <h1>Fallout – Scala Reale</h1>
+          <dl class="facts"><dt>Tipo di progetto</dt><dd>Traduzione</dd><dt>Data</dt><dd>Aprile 2026 (in uscita per Lucca Comics &amp; Games 2026)</dd><dt>Lingua</dt><dd>Inglese &gt; Italiano</dd><dt>Editore</dt><dd>Need Games</dd></dl>
+          <p>Chi non ama i simpatici abitanti dei Vault vestiti di blu? In questa rocambolesca avventura... e niente, non ve lo svelo! Ma vi dirò che tradurre questo manuale è stato divertente e impegnativo, per cercare di renderne l&#x27;intrinseca ironia.</p>
         </div>
-
-        <div class="project-description">
-        <p>Chi non ama i simpatici abitanti dei Vault vestiti di blu? In questa rocambolesca avventura... e niente, non ve lo svelo! Ma vi dirò che tradurre questo manuale è stato divertente e impegnativo, per cercare di renderne l&#x27;intrinseca ironia.</p>
-        </div>
-      </article>
-    </div>
+      </div>
+      <nav class="pager" aria-label="Altri progetti"><a href="progetto-dnd-ravenloft.html"><small>← Precedente</small>D&amp;D Ravenloft – Le Nebbie del Terrore</a><a class="next" href="progetto-dnd-adventurer.html"><small>Successivo →</small>D&amp;D Adventurer</a></nav>
+    </article>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer" id="contatti">
     <div class="container">
       <div class="footer-grid">
-        <div>+39 328 286 47 37<br><a href="mailto:alessandro.valli@gmail.com">alessandro.valli@gmail.com</a></div>
-        <div>+39 349 863 7429<br><a href="mailto:susanna.pedone@gmail.com">susanna.pedone@gmail.com</a></div>
-        <ul class="footer-links">
-          <li><a href="privacy.html">Informativa sulla privacy</a></li>
-          <li><a href="accessibilita.html">Dichiarazione di accessibilità</a></li>
-          <li><a href="cookie.html">Cookie Policy</a></li>
-        </ul>
+        <div>
+          <h2>Alessandro Valli</h2>
+          <a href="tel:+393282864737">+39 328 286 47 37</a><br>
+          <a href="mailto:alessandro.valli@gmail.com">alessandro.valli@gmail.com</a>
+        </div>
+        <div>
+          <h2>Susanna Pedone</h2>
+          <a href="tel:+393498637429">+39 349 863 7429</a><br>
+          <a href="mailto:susanna.pedone@gmail.com">susanna.pedone@gmail.com</a>
+        </div>
+        <div>
+          <h2>Informazioni</h2>
+          <ul>
+            <li><a href="privacy.html">Informativa sulla privacy</a></li>
+            <li><a href="cookie.html">Cookie Policy</a></li>
+            <li><a href="accessibilita.html">Dichiarazione di accessibilità</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="footer-legal">
+      <p class="footer-legal">
         Nuova Asterisko SRLs – Via Sarzanese 2810 – 55100 Lucca (LU) — Italia<br>
-        CCIAA Toscana Nord-Ovest – P. IVA 02720890462 – N. REA LU - 265598 – Capitale sociale € 1.000
-      </div>
-      <div class="footer-copy">© <span id="current-year">2026</span> by Nuova Asterisko SRLs.</div>
+        CCIAA Toscana Nord-Ovest – P. IVA 02720890462 – N. REA LU - 265598 – Capitale sociale € 1.000<br>
+        © <span id="current-year">2026</span> Nuova Asterisko SRLs
+      </p>
     </div>
   </footer>
-
-  <script src="js/main.js"></script>
 </body>
 </html>
