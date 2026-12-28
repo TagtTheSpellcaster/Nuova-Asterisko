@@ -1,149 +1,151 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Nuova Asterisko SRLs</title>
-    
-    <!-- FAVICON -->
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-    
-    <!-- IMPORTAZIONE SAIRA DA GOOGLE FONTS (FONDAMENTALE) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Saira:wght@200;700&display=swap" rel="stylesheet">
-    
-    <!-- FOGLIO DI STILE -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Nuova Asterisko SRLs</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto principale</a>
 
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand" aria-label="Nuova Asterisko SRLs — Torna alla home">
+        <svg class="brand-logo" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 22 L40 34 L68 22 L68 58 L40 70 L12 58 Z" stroke="#146392" stroke-width="3.2" stroke-linejoin="round"/>
+          <path d="M40 34 L40 70" stroke="#146392" stroke-width="3.2"/>
+          <path d="M18 16 L40 26 L62 16" stroke="#146392" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M26 11 L40 18 L54 11" stroke="#146392" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">Nuova Asterisko SRLs</span>
+          <span class="brand-tagline">Diamo voce ai mondi immaginari</span>
+        </span>
+      </a>
+    </div>
 
-    <a class="skip-link" href="#main-content">Passa al contenuto principale</a>
+    <nav class="site-nav" aria-label="Navigazione principale">
+      <div class="container">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+          <li><a href="privacy.html">Informativa sulla privacy</a></li>
+          <li><a href="accessibilita.html">Dichiarazione di accessibilità</a></li>
+          <li><a href="cookie.html">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
 
-    <!-- HEADER / NAVIGAZIONE (Identico a index) -->
-    <header class="site-header">
-        <div class="container">
-            <div class="logo-container">
-                <a href="index.html#home">
-                    <img src="pictures/logo ale_edited.avif" alt="Nuova Asterisko SRLs" class="logo-img">
-                </a>
-            </div>
-            <nav class="site-nav" aria-label="Menu principale">
-                <ul>
-                    <li><a href="index.html#home">Home</a></li>
-                    <li><a href="index.html#blog">Blog</a></li>
-                    <li><a href="portfolio.html">Portfolio</a></li>
-                    <li><a href="#privacy">Informativa sulla privacy</a></li>
-                    <li><a href="#accessibilita">Dichiarazione di accessibilità</a></li>
-                    <li><a href="#cookie">Cookie Policy</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+  <main id="contenuto" class="section">
+    <div class="container text-center">
+      <h1 class="section-title">Il nostro portfolio</h1>
+      <p class="section-intro">
+        Ecco il nostro portfolio. Qui troverai una selezione dei nostri lavori. Scopri i progetti a cui abbiamo lavorato per saperne di più su ciò che facciamo.
+      </p>
 
-    <!-- CONTENUTO PRINCIPALE -->
-    <main id="main-content">
-        <section class="intro-section">
-            <div class="container">
-                <h2>Il nostro portfolio</h2>
-                <p class="intro-lead">Ecco il nostro portfolio. Qui troverai una selezione dei nostri lavori. Sotto i progetti con la dicitura «in corso» per scoprire i titoli su cui stiamo lavorando.</p>
+      <div class="portfolio-grid" style="text-align:left;">
+        <a href="progetto-hunter-alma-mater.html" class="portfolio-item">
+          <img src="img/portfolio/alma-mater.jpg" alt="Copertina di Hunter – Alma Mater">
+          <div class="portfolio-caption">Hunter – Alma Mater</div>
+        </a>
+        <a href="progetto-ben-10-alien-adventures.html" class="portfolio-item">
+          <img src="img/portfolio/ben-10.jpg" alt="Copertina di Ben 10">
+          <div class="portfolio-caption">Ben 10 Alien Adventures</div>
+        </a>
+        <a href="progetto-draghi-e-creature-fantastiche.html" class="portfolio-item">
+          <img src="img/portfolio/draghi.jpeg" alt="Copertina di Draghi e creature fantastiche">
+          <div class="portfolio-caption">Draghi e creature fantastiche</div>
+        </a>
+        <a href="progetto-dnd-avventure-nel-faerun.html" class="portfolio-item">
+          <img src="img/portfolio/avventure-faerun.jpg" alt="Copertina di Dungeons &amp; Dragons – Avventure nel Faerûn">
+          <div class="portfolio-caption">Dungeons &amp; Dragons – Avventure nel Faerûn</div>
+        </a>
+        <a href="progetto-dnd-eroi-del-faerun.html" class="portfolio-item">
+          <img src="img/portfolio/eroi-faerun.jpg" alt="Copertina di Dungeons &amp; Dragons – Eroi del Faerûn">
+          <div class="portfolio-caption">Dungeons &amp; Dragons – Eroi del Faerûn</div>
+        </a>
+        <a href="progetto-grifoni-blades-for-hire.html" class="portfolio-item">
+          <img src="img/portfolio/grifoni.png" alt="Copertina di Grifoni – Blades for Hire">
+          <div class="portfolio-caption">Grifoni – Blades for Hire</div>
+        </a>
+        <a href="progetto-marvel-spiderverse.html" class="portfolio-item">
+          <img src="img/portfolio/spiderverse.jpeg" alt="Copertina di Marvel Multiverse RPG – Espansione Spiderverse">
+          <div class="portfolio-caption">Marvel Multiverse RPG – Espansione Spiderverse</div>
+        </a>
+        <a href="progetto-marvel-x-men.html" class="portfolio-item">
+          <img src="img/portfolio/x-men.jpeg" alt="Copertina di Marvel Multiverse RPG – Espansione X-Men">
+          <div class="portfolio-caption">Marvel Multiverse RPG – Espansione X-Men</div>
+        </a>
+        <a href="progetto-paranoia-libro-complice.html" class="portfolio-item">
+          <img src="img/portfolio/paranoia.webp" alt="Copertina di Paranoia – Il Libro Complice">
+          <div class="portfolio-caption">Paranoia – Il Libro Complice</div>
+        </a>
+        <a href="progetto-dnd-ravenloft.html" class="portfolio-item">
+          <img src="img/portfolio/ravenloft.jpg" alt="Copertina di D&amp;D Ravenloft – Le Nebbie del Terrore">
+          <div class="portfolio-caption">D&amp;D Ravenloft – Le Nebbie del Terrore</div>
+        </a>
+        <a href="progetto-fallout-scala-reale.html" class="portfolio-item">
+          <img src="img/portfolio/scala-reale.webp" alt="Copertina di Fallout – Scala Reale">
+          <div class="portfolio-caption">Fallout – Scala Reale</div>
+        </a>
+        <a href="progetto-dnd-adventurer.html" class="portfolio-item">
+          <img src="img/portfolio/dnd-adventurer.jpg" alt="Copertina di D&amp;D Adventurer">
+          <div class="portfolio-caption">D&amp;D Adventurer</div>
+        </a>
+        <a href="progetto-planet-metal.html" class="portfolio-item">
+          <img src="img/portfolio/planet-metal.jpg" alt="Copertina di Planet Metal">
+          <div class="portfolio-caption">Planet Metal</div>
+        </a>
+        <a href="progetto-one-piece.html" class="portfolio-item">
+          <img src="img/portfolio/one-piece.jpg" alt="Copertina di One Piece Collezione ufficiale">
+          <div class="portfolio-caption">One Piece Collezione ufficiale</div>
+        </a>
+        <a href="progetto-revenge.html" class="portfolio-item">
+          <img src="img/portfolio/revenge.jpg" alt="Copertina di Revenge">
+          <div class="portfolio-caption">Revenge</div>
+        </a>
+        <a href="progetto-signore-degli-anelli.html" class="portfolio-item">
+          <img src="img/portfolio/signore-degli-anelli.jpeg" alt="Targa STI">
+          <div class="portfolio-caption">Revisione &quot;Il Signore degli Anelli&quot;</div>
+        </a>
+        <a href="progetto-topolino-paperino.html" class="portfolio-item">
+          <img src="img/portfolio/topolino-paperino.jpg" alt="Testata fumetto Topolino, Paperino &amp; Co.">
+          <div class="portfolio-caption">Topolino, Paperino &amp; Co.</div>
+        </a>
+        <a href="progetto-un-mondo-di-emozioni.html" class="portfolio-item">
+          <img src="img/portfolio/un-mondo-di-emozioni.jpg" alt="Copertina libro Un mondo di emozioni">
+          <div class="portfolio-caption">Un mondo di emozioni</div>
+        </a>
+        <a href="progetto-werewolf-nazione-infranta.html" class="portfolio-item">
+          <img src="img/portfolio/werewolf.jpg" alt="Copertina di Werewolf – Nazione Infranta">
+          <div class="portfolio-caption">Werewolf – Nazione Infranta</div>
+        </a>
+      </div>
+    </div>
+  </main>
 
-                <!-- GRIGLIA PORTFOLIO (3 COLONNE) -->
-                <div class="portfolio-grid">
-                    
-                    <div class="portfolio-item">
-                        <img src="pictures/grifoni.png" alt="Grifoni – Blades for Hire">
-                    </div>
-                    
-                    <div class="portfolio-item">
-                        <img src="pictures/avventure_nel_faerun.jpg" alt="Dungeons & Dragons - Forgotten Realms Avventure nel Faerûn">
-                    </div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>+39 328 286 47 37<br><a href="mailto:alessandro.valli@gmail.com">alessandro.valli@gmail.com</a></div>
+        <div>+39 349 863 7429<br><a href="mailto:susanna.pedone@gmail.com">susanna.pedone@gmail.com</a></div>
+        <ul class="footer-links">
+          <li><a href="privacy.html">Informativa sulla privacy</a></li>
+          <li><a href="accessibilita.html">Dichiarazione di accessibilità</a></li>
+          <li><a href="cookie.html">Cookie Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-legal">
+        Nuova Asterisko SRLs – Via Sarzanese 2810 – 55100 Lucca (LU) — Italia<br>
+        CCIAA Toscana Nord-Ovest – P. IVA 02720890462 – N. REA LU - 265598 – Capitale sociale € 1.000
+      </div>
+      <div class="footer-copy">© <span id="current-year">2026</span> by Nuova Asterisko SRLs.</div>
+    </div>
+  </footer>
 
-                    <div class="portfolio-item">
-                        <img src="pictures/eroi_del_faerun.jpg" alt="Dungeons & Dragons - Forgotten Realms Eroi del Faerûn">
-                    </div>
-
-                    <div class="portfolio-item">
-                        <img src="pictures/paranoia.jpg" alt="Paranoia - Il Gioco di Ruolo">
-                    </div>
-
-                    <div class="portfolio-item">
-                        <img src="pictures/marvel-spiderverse.jpeg" alt="Marvel Multiverse - Spider-Verse Expansion">
-                    </div>
-
-                    <div class="portfolio-item">
-                        <img src="pictures/marvel-xmen.jpeg" alt="Marvel Multiverse - X-Men Expansion">
-                    </div>
-
-                    <div class="portfolio-item">
-                        <img src="pictures/alien-hunter.jpg" alt="Alien Hunter">
-                    </div>
-
-                    <div class="portfolio-item">
-                        <img src="pictures/dnd-adventurer.jpg" alt="D&D Adventurer">
-                    </div>
-
-                    <div class="portfolio-item">
-                        <img src="pictures/metal.jpg" alt="Pillole Metal">
-                    </div>
-
-                    <div class="portfolio-item">
-                        <img src="pictures/one-piece.jpg" alt="One Piece - Roronoa Zoro">
-                    </div>
-
-                    <div class="portfolio-item">
-                        <img src="pictures/paperino.jpg" alt="Paperino & Co">
-                    </div>
-
-                    <div class="portfolio-item">
-                        <img src="pictures/revenge.jpg" alt="Revenge">
-                    </div>
-
-                    <div class="portfolio-item">
-                        <img src="pictures/amico-invisibile.jpg" alt="L'amico invisibile">
-                    </div>
-
-                    <div class="portfolio-item">
-                        <img src="pictures/draghi.jpg" alt="Draghi - Draco Magister">
-                    </div>
-
-                    <div class="portfolio-item">
-                        <img src="pictures/ben10.jpg" alt="Ben 10 Adventures">
-                    </div>
-
-                    <div class="portfolio-item">
-                        <img src="pictures/attestato.jpg" alt="Attestato di ringraziamento">
-                    </div>
-
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- FOOTER (Identico a index) -->
-    <footer class="site-footer">
-        <div class="container footer-grid">
-            <div class="footer-contacts">
-                <p><a href="tel:+393282864737">+39 328 286 47 37</a></p>
-                <p><a href="mailto:alessandro.valli@gmail.com">alessandro.valli@gmail.com</a></p>
-                <p><a href="mailto:susanna.pedone@gmail.com">susanna.pedone@gmail.com</a></p>
-                <p><a href="tel:+393498637429">+39 349 863 7429</a></p>
-            </div>
-            <div class="footer-links" id="privacy">
-                <ul>
-                    <li><a href="#privacy">Informativa sulla privacy</a></li>
-                    <li><a href="#accessibilita">Dichiarazione di accessibilità</a></li>
-                    <li><a href="#cookie">Cookie Policy</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>© 2025 by Nuova Asterisko SRLs.</p>
-            <p>Nuova Asterisko SRLs – Via Sarzanese 2810 – 55100 Lucca (LU) — Italia</p>
-            <p>CCIAA Toscana Nord-Ovest – P. IVA 02720890462 – N. REA LU - 265598 – Capitale sociale € 1.000</p>
-            <p><a href="#cookie-settings">Impostazioni cookie</a></p>
-        </div>
-    </footer>
-
+  <script src="js/main.js"></script>
 </body>
 </html>
